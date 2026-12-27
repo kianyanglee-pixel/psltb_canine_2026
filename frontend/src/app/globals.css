@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-nunito), system-ui, sans-serif;
+  background:
+    radial-gradient(circle at 12% 8%, #fef08a80 0%, transparent 36%),
+    radial-gradient(circle at 88% 12%, #fed7aa99 0%, transparent 40%),
+    radial-gradient(circle at 50% 100%, #ffedd5aa 0%, transparent 45%),
+    #fffbf5;
+  color: #431407;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-fredoka), var(--font-nunito), system-ui, sans-serif;
+}

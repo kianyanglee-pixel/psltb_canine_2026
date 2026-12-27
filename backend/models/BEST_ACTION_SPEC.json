@@ -1,0 +1,41 @@
+{
+  "name": "stgcn_action_best",
+  "type": "stgcn",
+  "path": "C:\\Users\\kiany\\OneDrive\\Desktop\\Important stuffs\\Academic Stuff since 2025\\Useful stuffs\\Coding Own Portfolios and Learning\\PSLTB\\backend\\models\\stgcn_action_best.pt",
+  "onnx_path": "/home/user/24103947/canine_saved_models/onnx/stgcn_action_best.onnx",
+  "classes": [
+    "drinks",
+    "eats",
+    "jumping",
+    "pees",
+    "poops",
+    "running",
+    "sleeps",
+    "standing",
+    "walking"
+  ],
+  "thresholds": {
+    "drinks": 0.35,
+    "eats": 0.2,
+    "jumping": 0.2,
+    "pees": 0.2,
+    "poops": 0.709,
+    "running": 0.452,
+    "sleeps": 0.2,
+    "standing": 0.2,
+    "walking": 0.277
+  },
+  "best_params": {
+    "epochs": 60,
+    "patience": 12,
+    "batch_size": 32,
+    "lr": 0.0010954402174954544,
+    "wd": 2.2219331239743698e-05,
+    "dropout": 0.2,
+    "opt_name": "adamw",
+    "sched_name": "cosine",
+    "use_smote": true
+  },
+  "in_ch": 5,
+  "bio_dim": 0
+}

@@ -1,0 +1,31 @@
+{
+  "name": "stgcn_clinical_best",
+  "type": "stgcn",
+  "path": "C:\\Users\\kiany\\OneDrive\\Desktop\\Important stuffs\\Academic Stuff since 2025\\Useful stuffs\\Coding Own Portfolios and Learning\\PSLTB\\backend\\models\\stgcn_clinical_best.pt",
+  "onnx_path": "/home/user/24103947/canine_saved_models/onnx/stgcn_clinical_best.onnx",
+  "classes": [
+    "normal",
+    "limping",
+    "hunching",
+    "tail_tucking",
+    "grooming"
+  ],
+  "thresholds": {
+    "normal": 0.306,
+    "limping": 0.323,
+    "hunching": 0.629,
+    "tail_tucking": 0.422,
+    "grooming": 0.393
+  },
+  "best_params": {
+    "epochs": 40,
+    "patience": 16,
+    "batch_size": 16,
+    "lr": 0.000305156169641023,
+    "wd": 2.0511104188433963e-05,
+    "dropout": 0.2,
+    "use_smote": true
+  },
+  "in_ch": 5,
+  "bio_dim": 6
+}

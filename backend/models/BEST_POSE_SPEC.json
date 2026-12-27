@@ -1,0 +1,6 @@
+{
+  "name": "HRNet_w32_Best",
+  "type": "hrnet",
+  "path": "C:\\Users\\kiany\\OneDrive\\Desktop\\Important stuffs\\Academic Stuff since 2025\\Useful stuffs\\Coding Own Portfolios and Learning\\PSLTB\\backend\\models\\HRNet_w32_Best.pt",
+  "epochs": 12
+}
